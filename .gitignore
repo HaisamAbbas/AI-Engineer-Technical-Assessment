@@ -1,0 +1,31 @@
+# Virtual environment
+asses-env/
+venv/
+.venv/
+env/
+
+# Video demo files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled
+*.egg-info/
+dist/
+build/
